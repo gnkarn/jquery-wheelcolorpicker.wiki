@@ -1,4 +1,4 @@
-case 'hsv%':
+      case 'hsv%':
 				result = "hsv(" + 
 					Math.round(color.h * 255) + "," + 
 					Math.round(color.s * 255) + "," + 
@@ -6,5 +6,5 @@ case 'hsv%':
 				break;
 
 
-this is in order to adapta the output to hsv values form 0-255 ,
+this is in order to adapt the output to hsv values form 0-255 ,
 direclty compatible with fastled .
