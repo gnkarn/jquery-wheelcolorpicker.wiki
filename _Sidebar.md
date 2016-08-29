@@ -37,3 +37,4 @@ Contents
   2. [[Internal Properties|v2:Developer-Documentation#internal-properties]]
   3. [[Internal Functions|v2:Developer-Documentation#internal-functions]]
   4. [[Internal Event Handlers|v2:Developer-Documentation#internal-event-handlers]]
+  5. [[Modifications for FastLed]]
