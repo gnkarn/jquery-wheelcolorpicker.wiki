@@ -6,3 +6,4 @@ Welcome to the jQuery Wheel Color Picker Plugin Documentation! You may browse th
 4. [Supported Browsers](wiki/Features#supported-browsers)
 5. [Plugin Documentation](wiki/Documentation)
 6. [What's New on version 2](wiki/v2:What's-New)
+7.[modifications for FastLed](wiki/Modification-for-FastLed)
